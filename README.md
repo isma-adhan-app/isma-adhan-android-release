@@ -1,2 +1,1 @@
-# isma-adhan-android-release
-Official downloads of the Isma Adhan Android app
+Official downloads of the Isma Adhan Android app. Download the APK from the Releases page.
